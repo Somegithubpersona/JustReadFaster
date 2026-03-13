@@ -1,0 +1,2 @@
+"# JustReadFasterRepo"  initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/Somegithubpersona/JustReadFasterRepo.gitgit push -u origin main
+"# JustReadFasterRepo"  initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/Somegithubpersona/JustReadFasterRepo.gitgit push -u origin main
