@@ -1,20 +1,23 @@
   "use client"
-  import {useState, useRef, useLayoutEffect} from "react"
-  import Image from "next/image";
-  import Link from "next/link"
+  import {useState, useRef, useEffect} from "react"
 
   
   export default function Reader() {
 
+    
+    
     const [readtext, setText] = useState("")
 
-    const gettext = localStorage.getItem("readtext").split(" ")
+    const [gettext, setGettext] = useState([])
 
-    const [getwpm, setGetwpm] = useState(localStorage.getItem("howmanywords"))
+    const [getwpm, setGetwpm] = useState(300)
 
     const [isRunning, setIsRunning] = useState(false)
 
-    
+    useEffect(() => {
+      setGettext(localStorage.getItem("readtext")?.split(" ") || [])
+      setGetwpm(localStorage.getItem("howmanywords") || 300)
+    }, []) 
 
     let calculation = 60000/Number(getwpm)
 
